@@ -1,0 +1,299 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f5ef;
+  color: #263d2b;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+  background: #263d2b;
+  color: white;
+  padding: 24px 8%;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+.header p {
+  margin: 5px 0 0;
+  color: #dce5d8;
+  font-size: 14px;
+}
+
+/* Main layout */
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 45px 24px;
+}
+
+.welcome {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #758568;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.welcome h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.welcome p:last-child {
+  color: #718071;
+  line-height: 1.6;
+}
+
+/* Cards */
+
+.progress-card,
+.task-section {
+  background: #fff;
+  border: 1px solid #e4e8df;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 15px rgba(38, 61, 43, 0.04);
+}
+
+.progress-heading,
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.progress-heading h3,
+.section-heading h3 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.progress-heading p,
+.section-heading p {
+  color: #829082;
+  font-size: 14px;
+}
+
+.progress-heading strong {
+  font-size: 28px;
+  color: #526c4e;
+}
+
+/* Progress bar */
+
+.progress-track {
+  height: 10px;
+  background: #edf0e9;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 18px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #758568;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* Task form */
+
+.task-form {
+  display: grid;
+  grid-template-columns: 1fr 190px auto;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.task-form input {
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #dce2d8;
+  border-radius: 8px;
+  background: #fbfcf9;
+  color: #263d2b;
+}
+
+.task-form input:focus {
+  outline: 2px solid #a7b59d;
+  border-color: #758568;
+}
+
+.task-form button {
+  border: none;
+  border-radius: 8px;
+  padding: 13px 18px;
+  background: #526c4e;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background: #263d2b;
+}
+
+/* Empty state */
+
+.empty-state {
+  text-align: center;
+  padding: 42px 15px;
+  background: #f8f9f5;
+  border-radius: 10px;
+}
+
+.empty-state h3 {
+  margin: 0 0 8px;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #829082;
+  font-size: 14px;
+}
+
+/* Task list */
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 5px;
+  border-bottom: 1px solid #edf0e9;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+/* Task checkbox */
+
+.task-info {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.task-info input {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: #526c4e;
+}
+
+/* Task name and due date */
+
+.task-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.task-name {
+  display: block;
+  width: 100%;
+  font-weight: 600;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.task-due {
+  display: block;
+  margin-top: 5px;
+  color: #829082;
+  font-size: 13px;
+  font-weight: 400;
+  text-align: left;
+}
+
+/* Completed task */
+
+.completed {
+  text-decoration: line-through;
+  color: #9aa398;
+}
+
+/* Delete button */
+
+.delete-button {
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid #e4e8df;
+  border-radius: 7px;
+  padding: 7px 12px;
+  color: #8a615b;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #f9eeee;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+  .header {
+    padding: 20px 6%;
+  }
+
+  .container {
+    padding: 30px 16px;
+  }
+
+  .welcome h2 {
+    font-size: 26px;
+  }
+
+  .progress-card,
+  .task-section {
+    padding: 20px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .task-form button {
+    width: 100%;
+  }
+
+  .task-item {
+    gap: 10px;
+  }
+}
